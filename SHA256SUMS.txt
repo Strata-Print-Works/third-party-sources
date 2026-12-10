@@ -1,0 +1,5 @@
+d97244baf15eb9377aa86714cb042d537ff3b1db13b7c2657cf865b820701cf0  OrcaSlicer-v2.4.2.tar.gz
+8f9f40d93838b912bd9ed35e598c0b7eabd08024cb18aa620c6aa9f9d49d0b57  PrusaSlicer-version_2.9.6.tar.gz
+3a8f8abe300d3cefb216fefe6ebf8bc2a8528dcbf172c1e78f94464edde0ea89  flathub-com.prusa3d.PrusaSlicer-2.9.6.tar.gz
+580e25231795d9e2933f435a761c07202ee4d664349840e0e81c9f5897cd4d21  prusa-slicer-2.9.6-flathub-manifest.json
+d1775e32e4628e64ef930f435b67bb63af7599acb6be2b335b9f19f16509f17f  glibc-2.42.tar.xz
